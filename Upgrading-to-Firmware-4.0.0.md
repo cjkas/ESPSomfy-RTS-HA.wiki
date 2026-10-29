@@ -2,11 +2,11 @@ ESPSomfy RTS firmware 4.0.0 changed how the device talks to Home Assistant. It s
 
 | Firmware | Integration |
 |---|---|
-| 4.0.0 and later | 3.0.0 and later |
-| before 4.0.0 | any; 3.0.0 and later work too |
+| 4.0.0 and later | 3.0.1 and later |
+| before 4.0.0 | any; 3.0.1 and later work too |
 
 # In this order
-1. **Update the integration** to 3.0.0 or later in HACS, and restart Home Assistant. It keeps working with your current firmware.
+1. **Update the integration** to 3.0.1 or later in HACS, and restart Home Assistant. It keeps working with your current firmware.
 2. **Update the firmware** to 4.0.0. From 3.x this is done over USB, with a backup and restore: see [From 3.x to 4.0.0](https://github.com/cjkas/ESPSomfy-RTS/wiki/Installing-the-Firmware#from-3x-to-400-flash-over-usb) in the ESPSomfy RTS wiki.
 3. Home Assistant reconnects on its own. The device keeps its id, so its entities, names and automations stay as they were.
 
