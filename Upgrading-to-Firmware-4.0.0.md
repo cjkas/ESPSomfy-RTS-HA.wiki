@@ -17,7 +17,11 @@ Updated the firmware first? The device's entities show as unavailable until you 
 "Secure Config Only" is gone. A device that used it becomes **Secured**, and every connection needs the PIN or password. If Home Assistant didn't have them, it asks for them under Settings &rarr; Devices & Services after the upgrade.
 
 ## Firmware updates
-The firmware entity shows the installed version, but can't install updates any more: the device no longer downloads them itself. Download the release from [GitHub](https://github.com/cjkas/ESPSomfy-RTS/releases) and upload it on the device's web page, as described in [Updating ESPSomfy RTS](https://github.com/cjkas/ESPSomfy-RTS/wiki/Updating-ESPSomfy-RTS).
+The firmware entity can't install updates any more: the device no longer downloads them itself.
+
+From version 3.0.4 of the integration, Home Assistant checks GitHub for the latest release every 6 hours, and the entity shows when it has a higher version number than the one installed, with its release notes. Pre-releases aren't offered, and what follows the number is ignored: `v4.0.0` isn't offered on `v4.0.0.beta`.
+
+To update, download the release from [GitHub](https://github.com/cjkas/ESPSomfy-RTS/releases) and upload it on the device's web page, as described in [Updating ESPSomfy RTS](https://github.com/cjkas/ESPSomfy-RTS/wiki/Updating-ESPSomfy-RTS).
 
 ## Scripts and other integrations
 If you also control the device from scripts, Node-RED or `rest_command`, they move from port 8081 to port 80, and only `/shadeCommand`, `/groupCommand` and `/tiltCommand` remain. See [Integrations](https://github.com/cjkas/ESPSomfy-RTS/wiki/Integrations) in the ESPSomfy RTS wiki. MQTT is unchanged.

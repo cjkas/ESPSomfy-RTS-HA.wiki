@@ -52,7 +52,7 @@ To tell the motors it is sunny or windy, call [`set_sunny` and `set_windy`](Serv
 |---|---|
 | Reboot ESP Device | a button that reboots the device |
 | Backup ESPSomfy RTS | a button that saves a backup of the device into your Home Assistant config directory, see [`backup`](Services#the-device) |
-| Firmware Update | the installed firmware version. From firmware 4.0.0 it can't install updates: see [Upgrading to firmware 4.0.0](Upgrading-to-Firmware-4.0.0#firmware-updates). |
+| Firmware Update | the installed firmware version. From firmware 4.0.0 it can't install updates; from integration 3.0.4 it shows when a newer release is out on GitHub, with its release notes. See [Upgrading to firmware 4.0.0](Upgrading-to-Firmware-4.0.0#firmware-updates). |
 
 ## Diagnostic sensors
 These are under Diagnostic on the device's page.
